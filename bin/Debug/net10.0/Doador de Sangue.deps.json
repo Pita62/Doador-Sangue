@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Doador de Sangue/1.0.0": {
+        "runtime": {
+          "Doador de Sangue.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Doador de Sangue/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

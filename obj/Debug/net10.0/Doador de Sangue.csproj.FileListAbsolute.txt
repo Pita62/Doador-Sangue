@@ -1,0 +1,14 @@
+D:\58-ETEC\PROJETOS C#\Doador de Sangue\bin\Debug\net10.0\Doador de Sangue.exe
+D:\58-ETEC\PROJETOS C#\Doador de Sangue\bin\Debug\net10.0\Doador de Sangue.deps.json
+D:\58-ETEC\PROJETOS C#\Doador de Sangue\bin\Debug\net10.0\Doador de Sangue.runtimeconfig.json
+D:\58-ETEC\PROJETOS C#\Doador de Sangue\bin\Debug\net10.0\Doador de Sangue.dll
+D:\58-ETEC\PROJETOS C#\Doador de Sangue\bin\Debug\net10.0\Doador de Sangue.pdb
+D:\58-ETEC\PROJETOS C#\Doador de Sangue\obj\Debug\net10.0\Doador de Sangue.GeneratedMSBuildEditorConfig.editorconfig
+D:\58-ETEC\PROJETOS C#\Doador de Sangue\obj\Debug\net10.0\Doador de Sangue.AssemblyInfoInputs.cache
+D:\58-ETEC\PROJETOS C#\Doador de Sangue\obj\Debug\net10.0\Doador de Sangue.AssemblyInfo.cs
+D:\58-ETEC\PROJETOS C#\Doador de Sangue\obj\Debug\net10.0\Doador de Sangue.csproj.CoreCompileInputs.cache
+D:\58-ETEC\PROJETOS C#\Doador de Sangue\obj\Debug\net10.0\Doador de Sangue.dll
+D:\58-ETEC\PROJETOS C#\Doador de Sangue\obj\Debug\net10.0\refint\Doador de Sangue.dll
+D:\58-ETEC\PROJETOS C#\Doador de Sangue\obj\Debug\net10.0\Doador de Sangue.pdb
+D:\58-ETEC\PROJETOS C#\Doador de Sangue\obj\Debug\net10.0\Doador de Sangue.genruntimeconfig.cache
+D:\58-ETEC\PROJETOS C#\Doador de Sangue\obj\Debug\net10.0\ref\Doador de Sangue.dll
